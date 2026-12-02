@@ -6,7 +6,7 @@ export const DBModule = TypeOrmModule.forRoot({
   port: 5433,
   username: 'postgres',
   password: 'qwerty007',
-  database: 'HW_lesson_09_booking',
+  database: 'HW_hotel_booking',
   autoLoadEntities: true,
   synchronize: true,
 });

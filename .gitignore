@@ -62,8 +62,7 @@ lerna-debug.log*
 # temp directory
 .temp
 .tmp
-.gitignore
-.gitattributes
+
 # Runtime data
 pids
 *.pid
